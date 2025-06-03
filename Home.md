@@ -65,7 +65,7 @@
 
 ## 🗃 프로젝트 명 
 
-마켓 칼리 *Market Karly*
+**마켓 칼리 *Market Karly***
 
 
 
