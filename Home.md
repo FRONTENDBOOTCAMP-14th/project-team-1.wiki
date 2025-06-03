@@ -30,9 +30,46 @@
 
 ## 🛠 기술스택
 
-##### Frontend : HTML, CSS, JavaScript
-##### Version Control : Git, GitHub
-##### Tools : VSCode, Chrome DevTools
+<table>
+  <thead>
+    <tr>
+      <th>분류</th>
+      <th>툴</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>사용 언어</td>
+      <td>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white"/> 
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+      </td>
+    </tr>
+    <tr>
+      <td>개발 환경</td>
+      <td>
+        <img src="https://img.shields.io/badge/VScode-007ACC?style=flat&logo=visualstudiocode&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td>협업</td>
+      <td>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white"/>
+      </td>
+    </tr>
+    <tr>
+      <td>배포</td>
+      <td>
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 
 
