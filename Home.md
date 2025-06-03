@@ -70,7 +70,7 @@
 
 ## 🔗 배포 링크
 
-[칼리 페이지 바로가기](https://marketkarly.netlify.app)
+[인덱스 페이지 바로가기](https://marketkarly.netlify.app)
 
 
 ## 📅 프로젝트 기간
