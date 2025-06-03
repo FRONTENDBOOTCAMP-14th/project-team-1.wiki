@@ -29,6 +29,13 @@
     <td align="center">윤정화</td>
     <td align="center">이희륜</td>
   </tr>
+<tr>
+    <td align="center">팀장</td>
+    <td align="center">팀원</td>
+    <td align="center">팀원</td>
+    <td align="center">팀원</td>
+    <td align="center">팀원</td>
+  </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/rhocci" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
