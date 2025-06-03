@@ -65,7 +65,7 @@
 
 ## 🗃 프로젝트 명 
 
-##### 마켓칼리
+마켓 칼리 *Market Karly*
 
 
 
@@ -140,7 +140,7 @@
 
 ## 📚 컨벤션
 
-##### Git Commit
+### Git Commit
 
 1. **Type** → 작업 내용의 큰 틀을 설명하는 단어 
 
@@ -163,7 +163,7 @@ comment: | 필요한 주석 추가 및 변경
 4. **Footer** → 중요한 변경 지점(Breaking Point)이 있을 때, 혹은 특정 이슈에 대한 해결 커밋일 때 해당 이슈번호를 태그
 * Subject와 Body, Footer 사이사이에는 줄바꿈을 한 줄씩 해줘야 함
 
-##### Git Branch
+### Git Branch
 
 브랜치명 | 설명 | merge할 곳
 -- | -- | --
@@ -174,7 +174,7 @@ feature/작업명 | 기능 개발 브랜치. 새로운 기능 추가 목적 | de
 fix/작업명 | 버그 픽스 브랜치. | develop
 docs/작업명 | 문서 브랜치. 문서 작성/수정/삭제 등 | develop
 
-##### HTML/CSS
+### HTML/CSS
 
 1. 클래스 네이밍은 BEM 방식을 사용한다.
 2. CSS 선언은 중요도 순으로 나열한다. (네이버 컨벤션 차용)
